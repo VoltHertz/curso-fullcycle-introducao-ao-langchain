@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.build/
+.dist/
+
+# Virtual env
+venv/
+.env
+.env.*
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Cache / Logs
+*.log
+.cache/
+.mypy_cache/
+.pytest_cache/
+
+# Data (adjust as needed)
+data/*
+!data/.gitkeep
+
+# Secrets
+secret*/
+
